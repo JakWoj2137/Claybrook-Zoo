@@ -1,0 +1,31 @@
+h1 {
+    color: rgb(9, 99, 29);
+    font-family: arial;
+}
+
+p {
+    font-family: arial;
+    color:rgb(9, 138, 37);
+    font-style: italic;
+}
+
+body {
+    background-color: rgb(10, 43, 7);
+}
+
+li {
+    font-family: arial;
+    color: darkolivegreen;
+}
+
+.list_top {
+    border-top: 1px dotted rgb(0, 102, 5);
+}
+
+a{
+    font-family: arial;
+    color:ghostwhite;
+    font-style: oblique;
+    text-decoration: none;
+    border: 1px ridge #020445
+}
