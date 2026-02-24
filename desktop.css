@@ -1,3 +1,15 @@
 .showNav {
     display: none;
 }
+#clicked .on {
+display: none;
+}
+#clicked .off {
+display: none;
+}
+#clicked:target .on {
+display: none;
+}
+#clicked:target .off {
+display: none;
+}
