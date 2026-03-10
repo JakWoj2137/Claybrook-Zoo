@@ -9,6 +9,10 @@ p {
     font-style: italic;
 }
 
+header {
+    background-color: rgb(10, 43, 7);
+}
+
 body {
     background-color: rgb(10, 43, 7);
 }

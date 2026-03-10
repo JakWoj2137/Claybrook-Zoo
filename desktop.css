@@ -13,3 +13,33 @@ display: none;
 #clicked:target .off {
 display: none;
 }
+nav ul {
+   list-style: none;
+display: flex;
+justify-content: space-around;
+text-align: center; 
+}
+nav > ul > li {
+position: relative;
+width: 100%;
+}
+nav > ul > li:hover ul {
+display: block;
+}
+nav ul ul li:hover {
+background-color: rgb(71, 88, 67);
+}
+nav ul ul {
+position: absolute;
+display: block;
+background-color: rgb(55, 73, 51);
+padding: 0;
+width: 100%;
+transform: translate(0, -100%);
+z-index: -1;
+transition: transform 0.5s ease-in; /* Note the property is transform not opacity */
+}
+nav>ul>li:hover ul {
+transform: translate(0,0);
+z-index: 1;
+}
